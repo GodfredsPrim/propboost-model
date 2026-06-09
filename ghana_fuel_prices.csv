@@ -1,0 +1,52 @@
+date,fuel_price
+# ============================================================================
+# GHANA FUEL PRICES DATA
+# ============================================================================
+#
+# This file provides REAL fuel price data to the agricultural price forecasting
+# model. Without this file, the model uses a SYNTHETIC estimate (which was
+# found to be the #1 predictor for Maize prices!).
+#
+# INSTRUCTIONS:
+# 1. Go to: https://npa.gov.gh/ex-pump-prices/
+# 2. Download the latest ex-pump price bulletins (PDF format)
+# 3. Enter the Petrol (Gasoline) pump price in GHS per litre
+# 4. Use the effective date from the NPA bulletin
+# 5. Prices are usually updated every 2 weeks (bi-weekly)
+# 6. Include ALL historical data you can find for best results
+#
+# FORMAT:
+# - date: DD/MM/YYYY format
+# - fuel_price: Petrol pump price in Ghana Cedis (GHS) per litre
+#
+# EXAMPLE DATA (fill in with real NPA data):
+# 
+# Historical reference prices (approximate):
+# 2015-01-01: ~3.5 GHS/litre
+# 2016-01-01: ~3.8 GHS/litre
+# 2017-01-01: ~4.2 GHS/litre
+# 2018-01-01: ~4.5 GHS/litre
+# 2019-01-01: ~4.8 GHS/litre
+# 2020-01-01: ~4.2 GHS/litre (drop due to COVID)
+# 2021-01-01: ~5.0 GHS/litre
+# 2022-01-01: ~6.5 GHS/litre
+# 2023-01-01: ~12.0 GHS/litre
+# 2024-01-01: ~14.5 GHS/litre
+# 2025-01-01: ~16.0 GHS/litre
+# 
+# Replace the example rows below with actual NPA data:
+# ============================================================================
+01/01/2023,12.00
+15/01/2023,12.25
+01/02/2023,12.50
+15/02/2023,12.75
+01/03/2023,13.00
+15/03/2023,13.25
+01/04/2023,13.50
+15/04/2023,13.75
+01/05/2023,14.00
+15/05/2023,14.25
+01/06/2023,14.50
+15/06/2023,14.25
+01/07/2023,14.00
+15/07/2023,14.50

@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter Notebooks (if any)
+.ipynb_checkpoints/
+
+# Training artifacts (can be regenerated)
+*.pkl
+
+# Plots and reports (can be regenerated)
+*.png
+performance_report.txt
+
+# Environment
+.env
+.venv/
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (keep CSVs committed as they are source data)
+# Uncomment if you don't want large CSV files in git:
+# *.csv

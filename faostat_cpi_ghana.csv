@@ -1,0 +1,910 @@
+Iso3,StartDate,EndDate,Area Code,Area Code (M49),Area,Item Code,Item,Element Code,Element,Months Code,Months,Year Code,Year,Unit,Value,Flag,Note
+GHA,2000-01-01,2000-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2000,2000,,12.598269,A,base year is 2015
+GHA,2001-01-01,2001-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2001,2001,,21.955490,A,base year is 2015
+GHA,2002-01-01,2002-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2002,2002,,25.614738,A,base year is 2015
+GHA,2003-01-01,2003-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2003,2003,,27.679600,A,base year is 2015
+GHA,2004-01-01,2004-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2004,2004,,36.331108,A,base year is 2015
+GHA,2005-01-01,2005-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2005,2005,,42.002943,A,base year is 2015
+GHA,2006-01-01,2006-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2006,2006,,46.890653,A,base year is 2015
+GHA,2007-01-01,2007-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2007,2007,,50.680589,A,base year is 2015
+GHA,2008-01-01,2008-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2008,2008,,56.064911,A,base year is 2015
+GHA,2009-01-01,2009-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2009,2009,,66.964244,A,base year is 2015
+GHA,2010-01-01,2010-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2010,2010,,73.054279,A,base year is 2015
+GHA,2011-01-01,2011-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2011,2011,,76.582839,A,base year is 2015
+GHA,2012-01-01,2012-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2012,2012,,79.175079,X,base year is 2015
+GHA,2013-01-01,2013-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2013,2013,,85.490843,X,base year is 2015
+GHA,2014-01-01,2014-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2014,2014,,91.557377,X,base year is 2015
+GHA,2015-01-01,2015-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2015,2015,,97.878825,X,base year is 2015
+GHA,2016-01-01,2016-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2016,2016,,105.871874,X,base year is 2015
+GHA,2017-01-01,2017-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2017,2017,,113.260172,X,base year is 2015
+GHA,2018-01-01,2018-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2018,2018,,120.973230,X,base year is 2015
+GHA,2019-01-01,2019-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2019,2019,,130.716040,X,base year is 2015
+GHA,2020-01-01,2020-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2020,2020,,139.078447,X,base year is 2015
+GHA,2021-01-01,2021-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2021,2021,,156.934811,X,base year is 2015
+GHA,2022-01-01,2022-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2022,2022,,178.437899,X,base year is 2015
+GHA,2023-01-01,2023-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2023,2023,,287.062472,A,base year is 2015
+GHA,2024-01-01,2024-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2024,2024,,365.047769,A,base year is 2015
+GHA,2025-01-01,2025-01-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7001,January,2025,2025,,468.356287,A,base year is 2015
+GHA,2000-02-01,2000-02-29,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2000,2000,,13.277844,A,base year is 2015
+GHA,2001-02-01,2001-02-28,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2001,2001,,23.471464,A,base year is 2015
+GHA,2002-02-01,2002-02-28,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2002,2002,,25.719288,A,base year is 2015
+GHA,2003-02-01,2003-02-28,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2003,2003,,30.711548,A,base year is 2015
+GHA,2004-02-01,2004-02-29,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2004,2004,,37.193645,A,base year is 2015
+GHA,2005-02-01,2005-02-28,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2005,2005,,42.787068,A,base year is 2015
+GHA,2006-02-01,2006-02-28,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2006,2006,,47.361128,A,base year is 2015
+GHA,2007-02-01,2007-02-28,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2007,2007,,51.856776,A,base year is 2015
+GHA,2008-02-01,2008-02-29,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2008,2008,,57.685436,A,base year is 2015
+GHA,2009-02-01,2009-02-28,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2009,2009,,68.610906,A,base year is 2015
+GHA,2010-02-01,2010-02-28,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2010,2010,,74.230466,A,base year is 2015
+GHA,2011-02-01,2011-02-28,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2011,2011,,77.628339,A,base year is 2015
+GHA,2012-02-01,2012-02-29,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2012,2012,,80.105082,X,base year is 2015
+GHA,2013-02-01,2013-02-28,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2013,2013,,85.490843,X,base year is 2015
+GHA,2014-02-01,2014-02-28,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2014,2014,,91.916726,X,base year is 2015
+GHA,2015-02-01,2015-02-28,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2015,2015,,98.365103,X,base year is 2015
+GHA,2016-02-01,2016-02-29,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2016,2016,,106.521394,X,base year is 2015
+GHA,2017-02-01,2017-02-28,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2017,2017,,114.153263,X,base year is 2015
+GHA,2018-02-01,2018-02-28,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2018,2018,,122.272271,X,base year is 2015
+GHA,2019-02-01,2019-02-28,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2019,2019,,132.177462,X,base year is 2015
+GHA,2020-02-01,2020-02-29,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2020,2020,,139.832941,X,base year is 2015
+GHA,2021-02-01,2021-02-28,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2021,2021,,156.934811,X,base year is 2015
+GHA,2022-02-01,2022-02-28,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2022,2022,,184.222355,X,base year is 2015
+GHA,2023-02-01,2023-02-28,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2023,2023,,292.872881,A,base year is 2015
+GHA,2024-02-01,2024-02-29,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2024,2024,,372.160163,A,base year is 2015
+GHA,2025-02-01,2025-02-28,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7002,February,2025,2025,,476.737169,A,base year is 2015
+GHA,2000-03-01,2000-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2000,2000,,14.375618,A,base year is 2015
+GHA,2001-03-01,2001-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2001,2001,,24.334001,A,base year is 2015
+GHA,2002-03-01,2002-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2002,2002,,25.902250,A,base year is 2015
+GHA,2003-03-01,2003-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2003,2003,,32.305935,A,base year is 2015
+GHA,2004-03-01,2004-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2004,2004,,37.925495,A,base year is 2015
+GHA,2005-03-01,2005-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2005,2005,,43.545055,A,base year is 2015
+GHA,2006-03-01,2006-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2006,2006,,48.197528,A,base year is 2015
+GHA,2007-03-01,2007-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2007,2007,,52.222701,A,base year is 2015
+GHA,2008-03-01,2008-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2008,2008,,58.992310,A,base year is 2015
+GHA,2009-03-01,2009-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2009,2009,,69.917780,A,base year is 2015
+GHA,2010-03-01,2010-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2010,2010,,75.040728,A,base year is 2015
+GHA,2011-03-01,2011-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2011,2011,,78.569289,A,base year is 2015
+GHA,2012-03-01,2012-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2012,2012,,80.105082,X,base year is 2015
+GHA,2013-03-01,2013-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2013,2013,,85.490843,X,base year is 2015
+GHA,2014-03-01,2014-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2014,2014,,92.512960,X,base year is 2015
+GHA,2015-03-01,2015-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2015,2015,,99.138048,X,base year is 2015
+GHA,2016-03-01,2016-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2016,2016,,107.333295,X,base year is 2015
+GHA,2017-03-01,2017-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2017,2017,,115.127544,X,base year is 2015
+GHA,2018-03-01,2018-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2018,2018,,123.571313,X,base year is 2015
+GHA,2019-03-01,2019-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2019,2019,,133.882454,X,base year is 2015
+GHA,2020-03-01,2020-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2020,2020,,141.970675,X,base year is 2015
+GHA,2021-03-01,2021-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2021,2021,,157.312059,X,base year is 2015
+GHA,2022-03-01,2022-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2022,2022,,192.521792,X,base year is 2015
+GHA,2023-03-01,2023-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2023,2023,,290.053361,A,base year is 2015
+GHA,2024-03-01,2024-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2024,2024,,375.964467,A,base year is 2015
+GHA,2025-03-01,2025-03-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7003,March,2025,2025,,475.595051,A,base year is 2015
+GHA,2000-04-01,2000-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2000,2000,,15.159743,A,base year is 2015
+GHA,2001-04-01,2001-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2001,2001,,25.431776,A,base year is 2015
+GHA,2002-04-01,2002-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2002,2002,,26.215900,A,base year is 2015
+GHA,2003-04-01,2003-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2003,2003,,32.253660,A,base year is 2015
+GHA,2004-04-01,2004-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2004,2004,,38.578932,A,base year is 2015
+GHA,2005-04-01,2005-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2005,2005,,44.303042,A,base year is 2015
+GHA,2006-04-01,2006-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2006,2006,,48.955515,A,base year is 2015
+GHA,2007-04-01,2007-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2007,2007,,53.425025,A,base year is 2015
+GHA,2008-04-01,2008-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2008,2008,,60.456009,A,base year is 2015
+GHA,2009-04-01,2009-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2009,2009,,72.139466,A,base year is 2015
+GHA,2010-04-01,2010-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2010,2010,,76.347602,A,base year is 2015
+GHA,2011-04-01,2011-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2011,2011,,79.536376,A,base year is 2015
+GHA,2012-04-01,2012-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2012,2012,,82.351396,X,base year is 2015
+GHA,2013-04-01,2013-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2013,2013,,87.765337,X,base year is 2015
+GHA,2014-04-01,2014-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2014,2014,,93.877672,X,base year is 2015
+GHA,2015-04-01,2015-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2015,2015,,100.614178,X,base year is 2015
+GHA,2016-04-01,2016-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2016,2016,,109.038287,X,base year is 2015
+GHA,2017-04-01,2017-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2017,2017,,116.264205,X,base year is 2015
+GHA,2018-04-01,2018-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2018,2018,,124.870354,X,base year is 2015
+GHA,2019-04-01,2019-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2019,2019,,133.963644,X,base year is 2015
+GHA,2020-04-01,2020-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2020,2020,,151.150355,X,base year is 2015
+GHA,2021-04-01,2021-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2021,2021,,160.833032,X,base year is 2015
+GHA,2022-04-01,2022-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2022,2022,,203.713457,X,base year is 2015
+GHA,2023-04-01,2023-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2023,2023,,302.624104,A,base year is 2015
+GHA,2024-04-01,2024-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2024,2024,,383.727364,A,base year is 2015
+GHA,2025-04-01,2025-04-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7004,April,2025,2025,,479.659205,A,base year is 2015
+GHA,2000-05-01,2000-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2000,2000,,16.780267,A,base year is 2015
+GHA,2001-05-01,2001-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2001,2001,,26.529550,A,base year is 2015
+GHA,2002-05-01,2002-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2002,2002,,26.634100,A,base year is 2015
+GHA,2003-05-01,2003-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2003,2003,,33.743497,A,base year is 2015
+GHA,2004-05-01,2004-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2004,2004,,39.650569,A,base year is 2015
+GHA,2005-05-01,2005-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2005,2005,,44.747379,A,base year is 2015
+GHA,2006-05-01,2006-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2006,2006,,49.844189,A,base year is 2015
+GHA,2007-05-01,2007-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2007,2007,,54.940999,A,base year is 2015
+GHA,2008-05-01,2008-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2008,2008,,63.644783,A,base year is 2015
+GHA,2009-05-01,2009-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2009,2009,,74.570253,A,base year is 2015
+GHA,2010-05-01,2010-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2010,2010,,78.046539,A,base year is 2015
+GHA,2011-05-01,2011-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2011,2011,,81.130762,A,base year is 2015
+GHA,2012-05-01,2012-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2012,2012,,82.351396,X,base year is 2015
+GHA,2013-05-01,2013-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2013,2013,,87.765337,X,base year is 2015
+GHA,2014-05-01,2014-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2014,2014,,94.795493,X,base year is 2015
+GHA,2015-05-01,2015-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2015,2015,,101.744928,X,base year is 2015
+GHA,2016-05-01,2016-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2016,2016,,110.337329,X,base year is 2015
+GHA,2017-05-01,2017-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2017,2017,,117.319676,X,base year is 2015
+GHA,2018-05-01,2018-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2018,2018,,126.250586,X,base year is 2015
+GHA,2019-05-01,2019-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2019,2019,,134.775545,X,base year is 2015
+GHA,2020-05-01,2020-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2020,2020,,154.545580,X,base year is 2015
+GHA,2021-05-01,2021-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2021,2021,,162.970766,X,base year is 2015
+GHA,2022-05-01,2022-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2022,2022,,212.012894,X,base year is 2015
+GHA,2023-05-01,2023-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2023,2023,,321.546381,A,base year is 2015
+GHA,2024-05-01,2024-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2024,2024,,394.215863,A,base year is 2015
+GHA,2025-05-01,2025-05-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7005,May,2025,2025,,484.097080,A,base year is 2015
+GHA,2000-06-01,2000-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2000,2000,,17.930317,A,base year is 2015
+GHA,2001-06-01,2001-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2001,2001,,26.686375,A,base year is 2015
+GHA,2002-06-01,2002-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2002,2002,,26.843200,A,base year is 2015
+GHA,2003-06-01,2003-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2003,2003,,35.050371,A,base year is 2015
+GHA,2004-06-01,2004-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2004,2004,,40.669931,A,base year is 2015
+GHA,2005-06-01,2005-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2005,2005,,45.453091,A,base year is 2015
+GHA,2006-06-01,2006-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2006,2006,,50.314664,A,base year is 2015
+GHA,2007-06-01,2007-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2007,2007,,55.280787,A,base year is 2015
+GHA,2008-06-01,2008-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2008,2008,,65.108482,A,base year is 2015
+GHA,2009-06-01,2009-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2009,2009,,75.223690,A,base year is 2015
+GHA,2010-06-01,2010-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2010,2010,,79.823888,A,base year is 2015
+GHA,2011-06-01,2011-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2011,2011,,82.045574,A,base year is 2015
+GHA,2012-06-01,2012-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2012,2012,,82.969232,X,base year is 2015
+GHA,2013-06-01,2013-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2013,2013,,89.051439,X,base year is 2015
+GHA,2014-06-01,2014-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2014,2014,,96.114404,X,base year is 2015
+GHA,2015-06-01,2015-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2015,2015,,103.225201,X,base year is 2015
+GHA,2016-06-01,2016-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2016,2016,,112.042320,X,base year is 2015
+GHA,2017-06-01,2017-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2017,2017,,118.943478,X,base year is 2015
+GHA,2018-06-01,2018-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2018,2018,,127.630817,X,base year is 2015
+GHA,2019-06-01,2019-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2019,2019,,135.912206,X,base year is 2015
+GHA,2020-06-01,2020-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2020,2020,,154.671329,X,base year is 2015
+GHA,2021-06-01,2021-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2021,2021,,165.862994,X,base year is 2015
+GHA,2022-06-01,2022-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2022,2022,,216.791358,X,base year is 2015
+GHA,2023-06-01,2023-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2023,2023,,334.117124,A,base year is 2015
+GHA,2024-06-01,2024-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2024,2024,,414.305234,A,base year is 2015
+GHA,2025-06-01,2025-06-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7006,June,2025,2025,,481.836987,A,base year is 2015
+GHA,2000-07-01,2000-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2000,2000,,18.505341,A,base year is 2015
+GHA,2001-07-01,2001-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2001,2001,,26.215900,A,base year is 2015
+GHA,2002-07-01,2002-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2002,2002,,26.607963,A,base year is 2015
+GHA,2003-07-01,2003-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2003,2003,,35.756083,A,base year is 2015
+GHA,2004-07-01,2004-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2004,2004,,40.669931,A,base year is 2015
+GHA,2005-07-01,2005-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2005,2005,,45.348541,A,base year is 2015
+GHA,2006-07-01,2006-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2006,2006,,50.706726,A,base year is 2015
+GHA,2007-07-01,2007-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2007,2007,,55.855812,A,base year is 2015
+GHA,2008-07-01,2008-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2008,2008,,65.605095,A,base year is 2015
+GHA,2009-07-01,2009-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2009,2009,,75.563477,A,base year is 2015
+GHA,2010-07-01,2010-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2010,2010,,79.980713,A,base year is 2015
+GHA,2011-07-01,2011-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2011,2011,,82.594462,A,base year is 2015
+GHA,2012-07-01,2012-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2012,2012,,84.387866,X,base year is 2015
+GHA,2013-07-01,2013-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2013,2013,,90.572072,X,base year is 2015
+GHA,2014-07-01,2014-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2014,2014,,95.121221,X,base year is 2015
+GHA,2015-07-01,2015-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2015,2015,,102.351233,X,base year is 2015
+GHA,2016-07-01,2016-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2016,2016,,111.149229,X,base year is 2015
+GHA,2017-07-01,2017-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2017,2017,,119.187048,X,base year is 2015
+GHA,2018-07-01,2018-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2018,2018,,128.036768,X,base year is 2015
+GHA,2019-07-01,2019-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2019,2019,,136.480537,X,base year is 2015
+GHA,2020-07-01,2020-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2020,2020,,154.671329,X,base year is 2015
+GHA,2021-07-01,2021-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2021,2021,,169.258218,X,base year is 2015
+GHA,2022-07-01,2022-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2022,2022,,223.959054,X,base year is 2015
+GHA,2023-07-01,2023-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2023,2023,,346.853272,A,base year is 2015
+GHA,2024-07-01,2024-07-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7007,July,2024,2024,,421.426725,A,base year is 2015
+GHA,2000-08-01,2000-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2000,2000,,19.106504,A,base year is 2015
+GHA,2001-08-01,2001-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2001,2001,,24.804476,A,base year is 2015
+GHA,2002-08-01,2002-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2002,2002,,26.320450,A,base year is 2015
+GHA,2003-08-01,2003-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2003,2003,,35.181059,A,base year is 2015
+GHA,2004-08-01,2004-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2004,2004,,41.140406,A,base year is 2015
+GHA,2005-08-01,2005-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2005,2005,,45.348541,A,base year is 2015
+GHA,2006-08-01,2006-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2006,2006,,50.236252,A,base year is 2015
+GHA,2007-08-01,2007-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2007,2007,,55.280787,A,base year is 2015
+GHA,2008-08-01,2008-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2008,2008,,64.977795,A,base year is 2015
+GHA,2009-08-01,2009-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2009,2009,,74.570253,A,base year is 2015
+GHA,2010-08-01,2010-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2010,2010,,78.543151,A,base year is 2015
+GHA,2011-08-01,2011-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2011,2011,,81.522825,A,base year is 2015
+GHA,2012-08-01,2012-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2012,2012,,82.765560,X,base year is 2015
+GHA,2013-08-01,2013-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2013,2013,,89.330228,X,base year is 2015
+GHA,2014-08-01,2014-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2014,2014,,93.958475,X,base year is 2015
+GHA,2015-08-01,2015-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2015,2015,,101.115967,X,base year is 2015
+GHA,2016-08-01,2016-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2016,2016,,109.687808,X,base year is 2015
+GHA,2017-08-01,2017-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2017,2017,,117.725626,X,base year is 2015
+GHA,2018-08-01,2018-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2018,2018,,127.143677,X,base year is 2015
+GHA,2019-08-01,2019-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2019,2019,,137.569458,X,base year is 2015
+GHA,2020-08-01,2020-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2020,2020,,153.036591,X,base year is 2015
+GHA,2021-08-01,2021-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2021,2021,,169.635465,X,base year is 2015
+GHA,2022-08-01,2022-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2022,2022,,227.932724,A,base year is 2015
+GHA,2023-08-01,2023-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2023,2023,,346.229807,A,base year is 2015
+GHA,2024-08-01,2024-08-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7008,August,2024,2024,,412.359701,A,base year is 2015
+GHA,2000-09-01,2000-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2000,2000,,19.001954,A,base year is 2015
+GHA,2001-09-01,2001-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2001,2001,,23.706701,A,base year is 2015
+GHA,2002-09-01,2002-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2002,2002,,25.849975,A,base year is 2015
+GHA,2003-09-01,2003-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2003,2003,,34.031009,A,base year is 2015
+GHA,2004-09-01,2004-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2004,2004,,40.513106,A,base year is 2015
+GHA,2005-09-01,2005-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2005,2005,,45.845154,A,base year is 2015
+GHA,2006-09-01,2006-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2006,2006,,49.844189,A,base year is 2015
+GHA,2007-09-01,2007-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2007,2007,,54.470525,A,base year is 2015
+GHA,2008-09-01,2008-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2008,2008,,63.723195,A,base year is 2015
+GHA,2009-09-01,2009-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2009,2009,,71.878092,A,base year is 2015
+GHA,2010-09-01,2010-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2010,2010,,75.955540,A,base year is 2015
+GHA,2011-09-01,2011-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2011,2011,,78.778388,A,base year is 2015
+GHA,2012-09-01,2012-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2012,2012,,79.072838,X,base year is 2015
+GHA,2013-09-01,2013-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2013,2013,,86.100883,X,base year is 2015
+GHA,2014-09-01,2014-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2014,2014,,91.090427,X,base year is 2015
+GHA,2015-09-01,2015-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2015,2015,,98.213405,X,base year is 2015
+GHA,2016-09-01,2016-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2016,2016,,107.008535,X,base year is 2015
+GHA,2017-09-01,2017-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2017,2017,,115.695874,X,base year is 2015
+GHA,2018-09-01,2018-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2018,2018,,125.682255,X,base year is 2015
+GHA,2019-09-01,2019-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2019,2019,,137.192211,X,base year is 2015
+GHA,2020-09-01,2020-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2020,2020,,152.156348,X,base year is 2015
+GHA,2021-09-01,2021-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2021,2021,,169.635465,X,base year is 2015
+GHA,2022-09-01,2022-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2022,2022,,235.362001,A,base year is 2015
+GHA,2023-09-01,2023-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2023,2023,,351.484598,A,base year is 2015
+GHA,2024-09-01,2024-09-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7009,September,2024,2024,,429.162695,A,base year is 2015
+GHA,2000-10-01,2000-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2000,2000,,19.289466,A,base year is 2015
+GHA,2001-10-01,2001-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2001,2001,,24.307864,A,base year is 2015
+GHA,2002-10-01,2002-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2002,2002,,25.745426,A,base year is 2015
+GHA,2003-10-01,2003-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2003,2003,,34.919684,A,base year is 2015
+GHA,2004-10-01,2004-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2004,2004,,40.199456,A,base year is 2015
+GHA,2005-10-01,2005-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2005,2005,,45.975841,A,base year is 2015
+GHA,2006-10-01,2006-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2006,2006,,49.478265,A,base year is 2015
+GHA,2007-10-01,2007-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2007,2007,,53.843225,A,base year is 2015
+GHA,2008-10-01,2008-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2008,2008,,61.919709,A,base year is 2015
+GHA,2009-10-01,2009-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2009,2009,,70.309842,A,base year is 2015
+GHA,2010-10-01,2010-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2010,2010,,74.256603,A,base year is 2015
+GHA,2011-10-01,2011-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2011,2011,,77.262414,A,base year is 2015
+GHA,2012-10-01,2012-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2012,2012,,80.058955,X,base year is 2015
+GHA,2013-10-01,2013-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2013,2013,,85.572783,X,base year is 2015
+GHA,2014-10-01,2014-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2014,2014,,91.151090,X,base year is 2015
+GHA,2015-10-01,2015-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2015,2015,,98.273743,X,base year is 2015
+GHA,2016-10-01,2016-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2016,2016,,106.764965,X,base year is 2015
+GHA,2017-10-01,2017-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2017,2017,,115.533494,X,base year is 2015
+GHA,2018-10-01,2018-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2018,2018,,125.844635,X,base year is 2015
+GHA,2019-10-01,2019-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2019,2019,,135.305975,X,base year is 2015
+GHA,2020-10-01,2020-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2020,2020,,152.407846,X,base year is 2015
+GHA,2021-10-01,2021-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2021,2021,,169.132469,X,base year is 2015
+GHA,2022-10-01,2022-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2022,2022,,242.945103,A,base year is 2015
+GHA,2023-10-01,2023-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2023,2023,,351.650003,A,base year is 2015
+GHA,2024-10-01,2024-10-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7010,October,2024,2024,,431.826204,A,base year is 2015
+GHA,2000-11-01,2000-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2000,2000,,19.629253,A,base year is 2015
+GHA,2001-11-01,2001-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2001,2001,,24.229451,A,base year is 2015
+GHA,2002-11-01,2002-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2002,2002,,25.745426,A,base year is 2015
+GHA,2003-11-01,2003-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2003,2003,,35.285609,A,base year is 2015
+GHA,2004-11-01,2004-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2004,2004,,40.356281,A,base year is 2015
+GHA,2005-11-01,2005-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2005,2005,,46.394041,A,base year is 2015
+GHA,2006-11-01,2006-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2006,2006,,49.687364,A,base year is 2015
+GHA,2007-11-01,2007-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2007,2007,,54.418250,A,base year is 2015
+GHA,2008-11-01,2008-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2008,2008,,63.017483,A,base year is 2015
+GHA,2009-11-01,2009-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2009,2009,,70.832592,A,base year is 2015
+GHA,2010-11-01,2010-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2010,2010,,74.596390,A,base year is 2015
+GHA,2011-11-01,2011-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2011,2011,,77.889714,A,base year is 2015
+GHA,2012-11-01,2012-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2012,2012,,80.356179,X,base year is 2015
+GHA,2013-11-01,2013-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2013,2013,,86.209703,X,base year is 2015
+GHA,2014-11-01,2014-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2014,2014,,91.936622,X,base year is 2015
+GHA,2015-11-01,2015-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2015,2015,,99.217876,X,base year is 2015
+GHA,2016-11-01,2016-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2016,2016,,108.388766,X,base year is 2015
+GHA,2017-11-01,2017-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2017,2017,,116.913726,X,base year is 2015
+GHA,2018-11-01,2018-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2018,2018,,127.062487,X,base year is 2015
+GHA,2019-11-01,2019-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2019,2019,,136.814964,X,base year is 2015
+GHA,2020-11-01,2020-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2020,2020,,152.785093,X,base year is 2015
+GHA,2021-11-01,2021-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2021,2021,,172.779191,X,base year is 2015
+GHA,2022-11-01,2022-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2022,2022,,268.196398,A,base year is 2015
+GHA,2023-11-01,2023-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2023,2023,,354.627284,A,base year is 2015
+GHA,2024-11-01,2024-11-30,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7011,November,2024,2024,,446.475751,A,base year is 2015
+GHA,2000-12-01,2000-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2000,2000,,20.727028,A,base year is 2015
+GHA,2001-12-01,2001-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2001,2001,,24.595376,A,base year is 2015
+GHA,2002-12-01,2002-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2002,2002,,26.425000,A,base year is 2015
+GHA,2003-12-01,2003-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2003,2003,,35.337884,A,base year is 2015
+GHA,2004-12-01,2004-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2004,2004,,40.669931,A,base year is 2015
+GHA,2005-12-01,2005-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2005,2005,,46.472453,A,base year is 2015
+GHA,2006-12-01,2006-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2006,2006,,49.974877,A,base year is 2015
+GHA,2007-12-01,2007-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2007,2007,,55.228512,A,base year is 2015
+GHA,2008-12-01,2008-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2008,2008,,64.481183,A,base year is 2015
+GHA,2009-12-01,2009-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2009,2009,,72.113329,A,base year is 2015
+GHA,2010-12-01,2010-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2010,2010,,75.354378,A,base year is 2015
+GHA,2011-12-01,2011-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2011,2011,,78.569289,A,base year is 2015
+GHA,2012-12-01,2012-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2012,2012,,80.902876,X,base year is 2015
+GHA,2013-12-01,2013-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2013,2013,,86.761272,X,base year is 2015
+GHA,2014-12-01,2014-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2014,2014,,92.623729,X,base year is 2015
+GHA,2015-12-01,2015-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2015,2015,,100.037109,X,base year is 2015
+GHA,2016-12-01,2016-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2016,2016,,109.687808,X,base year is 2015
+GHA,2017-12-01,2017-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2017,2017,,118.456337,X,base year is 2015
+GHA,2018-12-01,2018-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2018,2018,,128.767478,X,base year is 2015
+GHA,2019-12-01,2019-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2019,2019,,136.060470,X,base year is 2015
+GHA,2020-12-01,2020-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2020,2020,,155.174325,X,base year is 2015
+GHA,2021-12-01,2021-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2021,2021,,174.916925,X,base year is 2015
+GHA,2022-12-01,2022-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2022,2022,,279.169439,A,base year is 2015
+GHA,2023-12-01,2023-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2023,2023,,359.242070,A,base year is 2015
+GHA,2024-12-01,2024-12-31,81,'288,Ghana,23013,"Consumer Prices, Food Indices (2015 = 100)",6125,Value,7012,December,2024,2024,,459.111366,A,base year is 2015
+GHA,2000-01-01,2000-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2000,2000,,8.542756,X,base year is 2015
+GHA,2001-01-01,2001-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2001,2001,,13.626831,X,base year is 2015
+GHA,2002-01-01,2002-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2002,2002,,16.296403,X,base year is 2015
+GHA,2003-01-01,2003-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2003,2003,,18.492639,X,base year is 2015
+GHA,2004-01-01,2004-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2004,2004,,23.846371,X,base year is 2015
+GHA,2005-01-01,2005-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2005,2005,,27.859518,X,base year is 2015
+GHA,2006-01-01,2006-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2006,2006,,31.414275,X,base year is 2015
+GHA,2007-01-01,2007-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2007,2007,,34.835703,X,base year is 2015
+GHA,2008-01-01,2008-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2008,2008,,39.298478,X,base year is 2015
+GHA,2009-01-01,2009-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2009,2009,,47.102231,X,base year is 2015
+GHA,2010-01-01,2010-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2010,2010,,54.065167,X,base year is 2015
+GHA,2011-01-01,2011-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2011,2011,,58.973822,X,base year is 2015
+GHA,2012-01-01,2012-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2012,2012,,64.122883,X,base year is 2015
+GHA,2013-01-01,2013-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2013,2013,,70.592490,X,base year is 2015
+GHA,2014-01-01,2014-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2014,2014,,80.331327,X,base year is 2015
+GHA,2015-01-01,2015-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2015,2015,,93.540993,X,base year is 2015
+GHA,2016-01-01,2016-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2016,2016,,111.306416,X,base year is 2015
+GHA,2017-01-01,2017-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2017,2017,,126.163787,X,base year is 2015
+GHA,2018-01-01,2018-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2018,2018,,139.221227,X,base year is 2015
+GHA,2019-01-01,2019-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2019,2019,,147.406680,X,base year is 2015
+GHA,2020-01-01,2020-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2020,2020,,158.796495,X,base year is 2015
+GHA,2021-01-01,2021-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2021,2021,,174.579052,X,base year is 2015
+GHA,2022-01-01,2022-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2022,2022,,198.838000,X,base year is 2015
+GHA,2023-01-01,2023-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2023,2023,,301.352685,X,base year is 2015
+GHA,2024-01-01,2024-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2024,2024,,372.141449,X,base year is 2015
+GHA,2025-01-01,2025-01-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7001,January,2025,2025,,459.672030,X,base year is 2015
+GHA,2000-02-01,2000-02-29,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2000,2000,,8.726486,X,base year is 2015
+GHA,2001-02-01,2001-02-28,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2001,2001,,14.019164,X,base year is 2015
+GHA,2002-02-01,2002-02-28,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2002,2002,,16.108628,X,base year is 2015
+GHA,2003-02-01,2003-02-28,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2003,2003,,20.212985,X,base year is 2015
+GHA,2004-02-01,2004-02-29,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2004,2004,,23.972139,X,base year is 2015
+GHA,2005-02-01,2005-02-28,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2005,2005,,28.037621,X,base year is 2015
+GHA,2006-02-01,2006-02-28,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2006,2006,,31.477650,X,base year is 2015
+GHA,2007-02-01,2007-02-28,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2007,2007,,34.757312,X,base year is 2015
+GHA,2008-02-01,2008-02-29,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2008,2008,,39.347797,X,base year is 2015
+GHA,2009-02-01,2009-02-28,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2009,2009,,47.349499,X,base year is 2015
+GHA,2010-02-01,2010-02-28,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2010,2010,,54.089491,X,base year is 2015
+GHA,2011-02-01,2011-02-28,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2011,2011,,59.046384,X,base year is 2015
+GHA,2012-02-01,2012-02-29,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2012,2012,,64.530253,X,base year is 2015
+GHA,2013-02-01,2013-02-28,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2013,2013,,71.238238,X,base year is 2015
+GHA,2014-02-01,2014-02-28,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2014,2014,,81.236196,X,base year is 2015
+GHA,2015-02-01,2015-02-28,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2015,2015,,94.642821,X,base year is 2015
+GHA,2016-02-01,2016-02-29,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2016,2016,,112.122018,X,base year is 2015
+GHA,2017-02-01,2017-02-28,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2017,2017,,126.969513,X,base year is 2015
+GHA,2018-02-01,2018-02-28,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2018,2018,,139.548360,X,base year is 2015
+GHA,2019-02-01,2019-02-28,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2019,2019,,148.051896,X,base year is 2015
+GHA,2020-02-01,2020-02-29,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2020,2020,,159.457804,X,base year is 2015
+GHA,2021-02-01,2021-02-28,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2021,2021,,175.859583,X,base year is 2015
+GHA,2022-02-01,2022-02-28,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2022,2022,,203.533280,X,base year is 2015
+GHA,2023-02-01,2023-02-28,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2023,2023,,306.993949,X,base year is 2015
+GHA,2024-02-01,2024-02-29,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2024,2024,,378.146666,X,base year is 2015
+GHA,2025-02-01,2025-02-28,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7002,February,2025,2025,,465.677246,X,base year is 2015
+GHA,2000-03-01,2000-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2000,2000,,8.958113,X,base year is 2015
+GHA,2001-03-01,2001-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2001,2001,,14.600813,X,base year is 2015
+GHA,2002-03-01,2002-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2002,2002,,15.956020,X,base year is 2015
+GHA,2003-03-01,2003-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2003,2003,,20.716715,X,base year is 2015
+GHA,2004-03-01,2004-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2004,2004,,23.951894,X,base year is 2015
+GHA,2005-03-01,2005-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2005,2005,,28.212622,X,base year is 2015
+GHA,2006-03-01,2006-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2006,2006,,31.396042,X,base year is 2015
+GHA,2007-03-01,2007-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2007,2007,,34.595601,X,base year is 2015
+GHA,2008-03-01,2008-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2008,2008,,39.365978,X,base year is 2015
+GHA,2009-03-01,2009-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2009,2009,,47.445981,X,base year is 2015
+GHA,2010-03-01,2010-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2010,2010,,53.765816,X,base year is 2015
+GHA,2011-03-01,2011-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2011,2011,,58.675960,X,base year is 2015
+GHA,2012-03-01,2012-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2012,2012,,64.624359,X,base year is 2015
+GHA,2013-03-01,2013-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2013,2013,,71.591663,X,base year is 2015
+GHA,2014-03-01,2014-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2014,2014,,81.987912,X,base year is 2015
+GHA,2015-03-01,2015-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2015,2015,,95.632119,X,base year is 2015
+GHA,2016-03-01,2016-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2016,2016,,114.010949,X,base year is 2015
+GHA,2017-03-01,2017-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2017,2017,,128.576792,X,base year is 2015
+GHA,2018-03-01,2018-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2018,2018,,140.097508,X,base year is 2015
+GHA,2019-03-01,2019-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2019,2019,,149.244499,X,base year is 2015
+GHA,2020-03-01,2020-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2020,2020,,160.768124,X,base year is 2015
+GHA,2021-03-01,2021-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2021,2021,,177.377164,X,base year is 2015
+GHA,2022-03-01,2022-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2022,2022,,211.714450,X,base year is 2015
+GHA,2023-03-01,2023-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2023,2023,,303.172447,X,base year is 2015
+GHA,2024-03-01,2024-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2024,2024,,381.240262,X,base year is 2015
+GHA,2025-03-01,2025-03-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7003,March,2025,2025,,466.769104,X,base year is 2015
+GHA,2000-04-01,2000-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2000,2000,,9.353351,X,base year is 2015
+GHA,2001-04-01,2001-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2001,2001,,14.931399,X,base year is 2015
+GHA,2002-04-01,2002-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2002,2002,,16.042473,X,base year is 2015
+GHA,2003-04-01,2003-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2003,2003,,20.748966,X,base year is 2015
+GHA,2004-04-01,2004-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2004,2004,,24.329970,X,base year is 2015
+GHA,2005-04-01,2005-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2005,2005,,28.501110,X,base year is 2015
+GHA,2006-04-01,2006-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2006,2006,,31.696705,X,base year is 2015
+GHA,2007-04-01,2007-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2007,2007,,35.024993,X,base year is 2015
+GHA,2008-04-01,2008-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2008,2008,,40.381562,X,base year is 2015
+GHA,2009-04-01,2009-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2009,2009,,48.683891,X,base year is 2015
+GHA,2010-04-01,2010-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2010,2010,,54.359703,X,base year is 2015
+GHA,2011-04-01,2011-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2011,2011,,59.262431,X,base year is 2015
+GHA,2012-04-01,2012-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2012,2012,,65.589137,X,base year is 2015
+GHA,2013-04-01,2013-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2013,2013,,72.717878,X,base year is 2015
+GHA,2014-04-01,2014-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2014,2014,,83.397768,X,base year is 2015
+GHA,2015-04-01,2015-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2015,2015,,97.373266,X,base year is 2015
+GHA,2016-04-01,2016-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2016,2016,,115.589334,X,base year is 2015
+GHA,2017-04-01,2017-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2017,2017,,130.661821,X,base year is 2015
+GHA,2018-04-01,2018-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2018,2018,,141.056623,X,base year is 2015
+GHA,2019-04-01,2019-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2019,2019,,150.163044,X,base year is 2015
+GHA,2020-04-01,2020-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2020,2020,,165.960104,X,base year is 2015
+GHA,2021-04-01,2021-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2021,2021,,180.105155,X,base year is 2015
+GHA,2022-04-01,2022-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2022,2022,,222.670103,X,base year is 2015
+GHA,2023-04-01,2023-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2023,2023,,310.269521,X,base year is 2015
+GHA,2024-04-01,2024-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2024,2024,,388.155360,X,base year is 2015
+GHA,2025-04-01,2025-04-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7004,April,2025,2025,,470.590605,X,base year is 2015
+GHA,2000-05-01,2000-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2000,2000,,9.884153,X,base year is 2015
+GHA,2001-05-01,2001-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2001,2001,,15.191602,X,base year is 2015
+GHA,2002-05-01,2002-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2002,2002,,15.925858,X,base year is 2015
+GHA,2003-05-01,2003-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2003,2003,,20.960791,X,base year is 2015
+GHA,2004-05-01,2004-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2004,2004,,24.653784,X,base year is 2015
+GHA,2005-05-01,2005-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2005,2005,,28.230863,X,base year is 2015
+GHA,2006-05-01,2006-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2006,2006,,31.547638,X,base year is 2015
+GHA,2007-05-01,2007-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2007,2007,,35.024781,X,base year is 2015
+GHA,2008-05-01,2008-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2008,2008,,40.936625,X,base year is 2015
+GHA,2009-05-01,2009-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2009,2009,,49.147790,X,base year is 2015
+GHA,2010-05-01,2010-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2010,2010,,54.395407,X,base year is 2015
+GHA,2011-05-01,2011-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2011,2011,,59.238264,X,base year is 2015
+GHA,2012-05-01,2012-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2012,2012,,65.969865,X,base year is 2015
+GHA,2013-05-01,2013-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2013,2013,,73.240825,X,base year is 2015
+GHA,2014-05-01,2014-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2014,2014,,84.111378,X,base year is 2015
+GHA,2015-05-01,2015-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2015,2015,,98.336785,X,base year is 2015
+GHA,2016-05-01,2016-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2016,2016,,116.909194,X,base year is 2015
+GHA,2017-05-01,2017-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2017,2017,,131.613345,X,base year is 2015
+GHA,2018-05-01,2018-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2018,2018,,141.846397,X,base year is 2015
+GHA,2019-05-01,2019-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2019,2019,,151.801328,X,base year is 2015
+GHA,2020-05-01,2020-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2020,2020,,168.809128,X,base year is 2015
+GHA,2021-05-01,2021-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2021,2021,,181.508147,X,base year is 2015
+GHA,2022-05-01,2022-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2022,2022,,231.633820,X,base year is 2015
+GHA,2023-05-01,2023-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2023,2023,,325.191574,X,base year is 2015
+GHA,2024-05-01,2024-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2024,2024,,400.347769,X,base year is 2015
+GHA,2025-05-01,2025-05-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7005,May,2025,2025,,474.048154,X,base year is 2015
+GHA,2000-06-01,2000-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2000,2000,,10.314298,X,base year is 2015
+GHA,2001-06-01,2001-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2001,2001,,15.272473,X,base year is 2015
+GHA,2002-06-01,2002-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2002,2002,,15.862550,X,base year is 2015
+GHA,2003-06-01,2003-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2003,2003,,21.087020,X,base year is 2015
+GHA,2004-06-01,2004-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2004,2004,,24.882820,X,base year is 2015
+GHA,2005-06-01,2005-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2005,2005,,28.378471,X,base year is 2015
+GHA,2006-06-01,2006-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2006,2006,,31.610801,X,base year is 2015
+GHA,2007-06-01,2007-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2007,2007,,34.988433,X,base year is 2015
+GHA,2008-06-01,2008-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2008,2008,,41.429500,X,base year is 2015
+GHA,2009-06-01,2009-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2009,2009,,50.022397,X,base year is 2015
+GHA,2010-06-01,2010-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2010,2010,,54.785474,X,base year is 2015
+GHA,2011-06-01,2011-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2011,2011,,59.494160,X,base year is 2015
+GHA,2012-06-01,2012-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2012,2012,,66.599244,X,base year is 2015
+GHA,2013-06-01,2013-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2013,2013,,74.341790,X,base year is 2015
+GHA,2014-06-01,2014-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2014,2014,,85.486442,X,base year is 2015
+GHA,2015-06-01,2015-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2015,2015,,100.086083,X,base year is 2015
+GHA,2016-06-01,2016-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2016,2016,,118.470745,X,base year is 2015
+GHA,2017-06-01,2017-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2017,2017,,132.807753,X,base year is 2015
+GHA,2018-06-01,2018-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2018,2018,,142.748167,X,base year is 2015
+GHA,2019-06-01,2019-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2019,2019,,153.457310,X,base year is 2015
+GHA,2020-06-01,2020-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2020,2020,,170.493692,X,base year is 2015
+GHA,2021-06-01,2021-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2021,2021,,183.813103,X,base year is 2015
+GHA,2022-06-01,2022-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2022,2022,,238.619828,X,base year is 2015
+GHA,2023-06-01,2023-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2023,2023,,335.564221,X,base year is 2015
+GHA,2024-06-01,2024-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2024,2024,,411.994250,X,base year is 2015
+GHA,2025-06-01,2025-06-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7006,June,2025,2025,,468.224914,X,base year is 2015
+GHA,2000-07-01,2000-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2000,2000,,10.694993,X,base year is 2015
+GHA,2001-07-01,2001-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2001,2001,,15.309415,X,base year is 2015
+GHA,2002-07-01,2002-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2002,2002,,15.912195,X,base year is 2015
+GHA,2003-07-01,2003-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2003,2003,,21.168410,X,base year is 2015
+GHA,2004-07-01,2004-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2004,2004,,24.350268,X,base year is 2015
+GHA,2005-07-01,2005-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2005,2005,,28.572315,X,base year is 2015
+GHA,2006-07-01,2006-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2006,2006,,32.259784,X,base year is 2015
+GHA,2007-07-01,2007-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2007,2007,,35.531309,X,base year is 2015
+GHA,2008-07-01,2008-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2008,2008,,42.038188,X,base year is 2015
+GHA,2009-07-01,2009-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2009,2009,,50.654823,X,base year is 2015
+GHA,2010-07-01,2010-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2010,2010,,55.445901,X,base year is 2015
+GHA,2011-07-01,2011-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2011,2011,,60.099080,X,base year is 2015
+GHA,2012-07-01,2012-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2012,2012,,67.335651,X,base year is 2015
+GHA,2013-07-01,2013-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2013,2013,,75.277210,X,base year is 2015
+GHA,2014-07-01,2014-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2014,2014,,86.813260,X,base year is 2015
+GHA,2015-07-01,2015-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2015,2015,,102.386162,X,base year is 2015
+GHA,2016-07-01,2016-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2016,2016,,119.502192,X,base year is 2015
+GHA,2017-07-01,2017-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2017,2017,,133.669280,X,base year is 2015
+GHA,2018-07-01,2018-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2018,2018,,143.263231,X,base year is 2015
+GHA,2019-07-01,2019-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2019,2019,,153.994170,X,base year is 2015
+GHA,2020-07-01,2020-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2020,2020,,171.448866,X,base year is 2015
+GHA,2021-07-01,2021-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2021,2021,,186.815237,X,base year is 2015
+GHA,2022-07-01,2022-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2022,2022,,246.146504,X,base year is 2015
+GHA,2023-07-01,2023-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2023,2023,,347.574654,X,base year is 2015
+GHA,2024-07-01,2024-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2024,2024,,420.365158,X,base year is 2015
+GHA,2025-07-01,2025-07-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7007,July,2025,2025,,471.500486,X,base year is 2015
+GHA,2000-08-01,2000-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2000,2000,,11.219874,X,base year is 2015
+GHA,2001-08-01,2001-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2001,2001,,15.023099,X,base year is 2015
+GHA,2002-08-01,2002-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2002,2002,,16.202161,X,base year is 2015
+GHA,2003-08-01,2003-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2003,2003,,21.642703,X,base year is 2015
+GHA,2004-08-01,2004-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2004,2004,,25.436307,X,base year is 2015
+GHA,2005-08-01,2005-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2005,2005,,28.827052,X,base year is 2015
+GHA,2006-08-01,2006-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2006,2006,,32.446773,X,base year is 2015
+GHA,2007-08-01,2007-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2007,2007,,35.823984,X,base year is 2015
+GHA,2008-08-01,2008-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2008,2008,,42.307869,X,base year is 2015
+GHA,2009-08-01,2009-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2009,2009,,50.620361,X,base year is 2015
+GHA,2010-08-01,2010-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2010,2010,,55.398122,X,base year is 2015
+GHA,2011-08-01,2011-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2011,2011,,60.057764,X,base year is 2015
+GHA,2012-08-01,2012-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2012,2012,,67.058240,X,base year is 2015
+GHA,2013-08-01,2013-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2013,2013,,74.737828,X,base year is 2015
+GHA,2014-08-01,2014-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2014,2014,,86.616633,X,base year is 2015
+GHA,2015-08-01,2015-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2015,2015,,101.618939,X,base year is 2015
+GHA,2016-08-01,2016-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2016,2016,,118.751934,X,base year is 2015
+GHA,2017-08-01,2017-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2017,2017,,133.404195,X,base year is 2015
+GHA,2018-08-01,2018-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2018,2018,,143.582367,X,base year is 2015
+GHA,2019-08-01,2019-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2019,2019,,154.631226,X,base year is 2015
+GHA,2020-08-01,2020-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2020,2020,,170.784766,X,base year is 2015
+GHA,2021-08-01,2021-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2021,2021,,187.313221,X,base year is 2015
+GHA,2022-08-01,2022-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2022,2022,,250.841784,X,base year is 2015
+GHA,2023-08-01,2023-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2023,2023,,346.846749,X,base year is 2015
+GHA,2024-08-01,2024-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2024,2024,,417.453538,X,base year is 2015
+GHA,2025-08-01,2025-08-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7008,August,2025,2025,,465.313294,X,base year is 2015
+GHA,2000-09-01,2000-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2000,2000,,11.612957,X,base year is 2015
+GHA,2001-09-01,2001-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2001,2001,,14.855138,X,base year is 2015
+GHA,2002-09-01,2002-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2002,2002,,16.450812,X,base year is 2015
+GHA,2003-09-01,2003-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2003,2003,,21.351419,X,base year is 2015
+GHA,2004-09-01,2004-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2004,2004,,25.545521,X,base year is 2015
+GHA,2005-09-01,2005-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2005,2005,,29.207995,X,base year is 2015
+GHA,2006-09-01,2006-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2006,2006,,32.617583,X,base year is 2015
+GHA,2007-09-01,2007-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2007,2007,,35.941719,X,base year is 2015
+GHA,2008-09-01,2008-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2008,2008,,42.372006,X,base year is 2015
+GHA,2009-09-01,2009-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2009,2009,,50.156455,X,base year is 2015
+GHA,2010-09-01,2010-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2010,2010,,54.862963,X,base year is 2015
+GHA,2011-09-01,2011-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2011,2011,,59.469268,X,base year is 2015
+GHA,2012-09-01,2012-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2012,2012,,66.309572,X,base year is 2015
+GHA,2013-09-01,2013-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2013,2013,,74.231382,X,base year is 2015
+GHA,2014-09-01,2014-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2014,2014,,86.457913,X,base year is 2015
+GHA,2015-09-01,2015-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2015,2015,,101.470756,X,base year is 2015
+GHA,2016-09-01,2016-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2016,2016,,118.938024,X,base year is 2015
+GHA,2017-09-01,2017-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2017,2017,,133.415792,X,base year is 2015
+GHA,2018-09-01,2018-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2018,2018,,143.718147,X,base year is 2015
+GHA,2019-09-01,2019-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2019,2019,,154.560085,X,base year is 2015
+GHA,2020-09-01,2020-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2020,2020,,170.486037,X,base year is 2015
+GHA,2021-09-01,2021-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2021,2021,,188.522611,X,base year is 2015
+GHA,2022-09-01,2022-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2022,2022,,255.858620,X,base year is 2015
+GHA,2023-09-01,2023-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2023,2023,,353.215918,X,base year is 2015
+GHA,2024-09-01,2024-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2024,2024,,429.100018,X,base year is 2015
+GHA,2025-09-01,2025-09-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7009,September,2025,2025,,469.498748,X,base year is 2015
+GHA,2000-10-01,2000-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2000,2000,,12.094159,X,base year is 2015
+GHA,2001-10-01,2001-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2001,2001,,15.299273,X,base year is 2015
+GHA,2002-10-01,2002-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2002,2002,,16.720658,X,base year is 2015
+GHA,2003-10-01,2003-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2003,2003,,22.266713,X,base year is 2015
+GHA,2004-10-01,2004-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2004,2004,,26.029976,X,base year is 2015
+GHA,2005-10-01,2005-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2005,2005,,29.913401,X,base year is 2015
+GHA,2006-10-01,2006-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2006,2006,,33.164662,X,base year is 2015
+GHA,2007-10-01,2007-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2007,2007,,36.527943,X,base year is 2015
+GHA,2008-10-01,2008-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2008,2008,,42.845940,X,base year is 2015
+GHA,2009-10-01,2009-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2009,2009,,50.575151,X,base year is 2015
+GHA,2010-10-01,2010-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2010,2010,,55.320077,X,base year is 2015
+GHA,2011-10-01,2011-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2011,2011,,60.053900,X,base year is 2015
+GHA,2012-10-01,2012-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2012,2012,,67.124776,X,base year is 2015
+GHA,2013-10-01,2013-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2013,2013,,75.909638,X,base year is 2015
+GHA,2014-10-01,2014-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2014,2014,,88.765614,X,base year is 2015
+GHA,2015-10-01,2015-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2015,2015,,104.197424,X,base year is 2015
+GHA,2016-10-01,2016-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2016,2016,,120.624298,X,base year is 2015
+GHA,2017-10-01,2017-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2017,2017,,134.668784,X,base year is 2015
+GHA,2018-10-01,2018-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2018,2018,,144.110535,X,base year is 2015
+GHA,2019-10-01,2019-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2019,2019,,155.086526,X,base year is 2015
+GHA,2020-10-01,2020-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2020,2020,,170.811284,X,base year is 2015
+GHA,2021-10-01,2021-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2021,2021,,189.660861,X,base year is 2015
+GHA,2022-10-01,2022-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2022,2022,,262.773718,X,base year is 2015
+GHA,2023-10-01,2023-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2023,2023,,355.217657,X,base year is 2015
+GHA,2024-10-01,2024-10-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7010,October,2024,2024,,432.739543,X,base year is 2015
+GHA,2000-11-01,2000-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2000,2000,,12.214466,X,base year is 2015
+GHA,2001-11-01,2001-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2001,2001,,15.257092,X,base year is 2015
+GHA,2002-11-01,2002-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2002,2002,,16.791762,X,base year is 2015
+GHA,2003-11-01,2003-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2003,2003,,22.439138,X,base year is 2015
+GHA,2004-11-01,2004-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2004,2004,,26.144580,X,base year is 2015
+GHA,2005-11-01,2005-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2005,2005,,29.975812,X,base year is 2015
+GHA,2006-11-01,2006-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2006,2006,,33.184369,X,base year is 2015
+GHA,2007-11-01,2007-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2007,2007,,36.967753,X,base year is 2015
+GHA,2008-11-01,2008-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2008,2008,,43.414206,X,base year is 2015
+GHA,2009-11-01,2009-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2009,2009,,50.758566,X,base year is 2015
+GHA,2010-11-01,2010-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2010,2010,,55.364938,X,base year is 2015
+GHA,2011-11-01,2011-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2011,2011,,60.097162,X,base year is 2015
+GHA,2012-11-01,2012-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2012,2012,,67.565679,X,base year is 2015
+GHA,2013-11-01,2013-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2013,2013,,76.498392,X,base year is 2015
+GHA,2014-11-01,2014-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2014,2014,,89.539862,X,base year is 2015
+GHA,2015-11-01,2015-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2015,2015,,105.277514,X,base year is 2015
+GHA,2016-11-01,2016-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2016,2016,,121.616778,X,base year is 2015
+GHA,2017-11-01,2017-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2017,2017,,135.897654,X,base year is 2015
+GHA,2018-11-01,2018-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2018,2018,,144.477683,X,base year is 2015
+GHA,2019-11-01,2019-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2019,2019,,156.082494,X,base year is 2015
+GHA,2020-11-01,2020-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2020,2020,,171.306584,X,base year is 2015
+GHA,2021-11-01,2021-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2021,2021,,192.364204,X,base year is 2015
+GHA,2022-11-01,2022-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2022,2022,,285.338774,X,base year is 2015
+GHA,2023-11-01,2023-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2023,2023,,360.676945,X,base year is 2015
+GHA,2024-11-01,2024-11-30,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7011,November,2024,2024,,443.840095,X,base year is 2015
+GHA,2000-12-01,2000-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2000,2000,,12.690911,X,base year is 2015
+GHA,2001-12-01,2001-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2001,2001,,15.349419,X,base year is 2015
+GHA,2002-12-01,2002-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2002,2002,,17.197525,X,base year is 2015
+GHA,2003-12-01,2003-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2003,2003,,22.575913,X,base year is 2015
+GHA,2004-12-01,2004-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2004,2004,,26.287608,X,base year is 2015
+GHA,2005-12-01,2005-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2005,2005,,29.943623,X,base year is 2015
+GHA,2006-12-01,2006-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2006,2006,,33.214434,X,base year is 2015
+GHA,2007-12-01,2007-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2007,2007,,37.448753,X,base year is 2015
+GHA,2008-12-01,2008-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2008,2008,,44.239487,X,base year is 2015
+GHA,2009-12-01,2009-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2009,2009,,51.305989,X,base year is 2015
+GHA,2010-12-01,2010-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2010,2010,,55.707428,X,base year is 2015
+GHA,2011-12-01,2011-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2011,2011,,60.487191,X,base year is 2015
+GHA,2012-12-01,2012-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2012,2012,,68.103073,X,base year is 2015
+GHA,2013-12-01,2013-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2013,2013,,77.293781,X,base year is 2015
+GHA,2014-12-01,2014-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2014,2014,,90.423656,X,base year is 2015
+GHA,2015-12-01,2015-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2015,2015,,106.421092,X,base year is 2015
+GHA,2016-12-01,2016-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2016,2016,,122.769435,X,base year is 2015
+GHA,2017-12-01,2017-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2017,2017,,137.282327,X,base year is 2015
+GHA,2018-12-01,2018-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2018,2018,,145.239958,X,base year is 2015
+GHA,2019-12-01,2019-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2019,2019,,156.509338,X,base year is 2015
+GHA,2020-12-01,2020-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2020,2020,,172.900857,X,base year is 2015
+GHA,2021-12-01,2021-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2021,2021,,194.726072,X,base year is 2015
+GHA,2022-12-01,2022-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2022,2022,,296.257349,X,base year is 2015
+GHA,2023-12-01,2023-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2023,2023,,364.862399,X,base year is 2015
+GHA,2024-12-01,2024-12-31,81,'288,Ghana,23012,"Consumer Prices, General Indices (2015 = 100)",6125,Value,7012,December,2024,2024,,451.847051,X,base year is 2015
+GHA,2001-01-01,2001-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2001,2001,%,74.273859,E,
+GHA,2002-01-01,2002-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2002,2002,%,16.666667,E,
+GHA,2003-01-01,2003-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2003,2003,%,8.061224,E,
+GHA,2004-01-01,2004-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2004,2004,%,31.255902,E,
+GHA,2005-01-01,2005-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2005,2005,%,15.611511,E,
+GHA,2006-01-01,2006-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2006,2006,%,11.636590,E,
+GHA,2007-01-01,2007-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2007,2007,%,8.082497,E,
+GHA,2008-01-01,2008-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2008,2008,%,10.624033,E,
+GHA,2009-01-01,2009-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2009,2009,%,19.440559,E,
+GHA,2010-01-01,2010-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2010,2010,%,9.094457,E,
+GHA,2011-01-01,2011-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2011,2011,%,4.830054,E,
+GHA,2012-01-01,2012-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2012,2012,%,3.384884,E,
+GHA,2013-01-01,2013-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2013,2013,%,7.976959,E,
+GHA,2014-01-01,2014-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2014,2014,%,7.096122,E,
+GHA,2015-01-01,2015-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2015,2015,%,6.904357,E,
+GHA,2016-01-01,2016-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2016,2016,%,8.166269,E,
+GHA,2017-01-01,2017-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2017,2017,%,6.978528,E,
+GHA,2018-01-01,2018-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2018,2018,%,6.810036,E,
+GHA,2019-01-01,2019-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2019,2019,%,8.053691,E,
+GHA,2020-01-01,2020-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2020,2020,%,6.397383,E,
+GHA,2021-01-01,2021-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2021,2021,%,12.839060,E,
+GHA,2022-01-01,2022-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2022,2022,%,13.701923,E,
+GHA,2023-01-01,2023-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2023,2023,%,60.875282,E,
+GHA,2024-01-01,2024-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2024,2024,%,27.166664,E,
+GHA,2025-01-01,2025-01-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7001,January,2025,2025,%,28.300000,E,
+GHA,2001-02-01,2001-02-28,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2001,2001,%,76.771654,E,
+GHA,2002-02-01,2002-02-28,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2002,2002,%,9.576837,E,
+GHA,2003-02-01,2003-02-28,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2003,2003,%,19.410569,E,
+GHA,2004-02-01,2004-02-29,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2004,2004,%,21.106383,E,
+GHA,2005-02-01,2005-02-28,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2005,2005,%,15.038651,E,
+GHA,2006-02-01,2006-02-28,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2006,2006,%,10.690287,E,
+GHA,2007-02-01,2007-02-28,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2007,2007,%,9.492274,E,
+GHA,2008-02-01,2008-02-29,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2008,2008,%,11.239919,E,
+GHA,2009-02-01,2009-02-28,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2009,2009,%,18.939737,E,
+GHA,2010-02-01,2010-02-28,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2010,2010,%,8.190476,E,
+GHA,2011-02-01,2011-02-28,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2011,2011,%,4.577465,E,
+GHA,2012-02-01,2012-02-29,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2012,2012,%,3.190514,E,
+GHA,2013-02-01,2013-02-28,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2013,2013,%,6.723371,E,
+GHA,2014-02-01,2014-02-28,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2014,2014,%,7.516457,E,
+GHA,2015-02-01,2015-02-28,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2015,2015,%,7.015456,E,
+GHA,2016-02-01,2016-02-29,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2016,2016,%,8.291855,E,
+GHA,2017-02-01,2017-02-28,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2017,2017,%,7.164634,E,
+GHA,2018-02-01,2018-02-28,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2018,2018,%,7.112376,E,
+GHA,2019-02-01,2019-02-28,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2019,2019,%,8.100930,E,
+GHA,2020-02-01,2020-02-29,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2020,2020,%,5.791819,E,
+GHA,2021-02-01,2021-02-28,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2021,2021,%,12.230216,E,
+GHA,2022-02-01,2022-02-28,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2022,2022,%,17.387821,E,
+GHA,2023-02-01,2023-02-28,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2023,2023,%,58.977927,E,
+GHA,2024-02-01,2024-02-29,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2024,2024,%,27.072251,E,
+GHA,2025-02-01,2025-02-28,81,'288,Ghana,23014,Food price inflation,6121,Value,7002,February,2025,2025,%,28.100000,E,
+GHA,2001-03-01,2001-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2001,2001,%,69.272727,E,
+GHA,2002-03-01,2002-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2002,2002,%,6.444683,E,
+GHA,2003-03-01,2003-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2003,2003,%,24.722503,E,
+GHA,2004-03-01,2004-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2004,2004,%,17.394822,E,
+GHA,2005-03-01,2005-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2005,2005,%,14.817367,E,
+GHA,2006-03-01,2006-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2006,2006,%,10.684274,E,
+GHA,2007-03-01,2007-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2007,2007,%,8.351410,E,
+GHA,2008-03-01,2008-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2008,2008,%,12.962963,E,
+GHA,2009-03-01,2009-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2009,2009,%,18.520160,E,
+GHA,2010-03-01,2010-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2010,2010,%,7.327103,E,
+GHA,2011-03-01,2011-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2011,2011,%,4.702194,E,
+GHA,2012-03-01,2012-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2012,2012,%,1.954699,E,
+GHA,2013-03-01,2013-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2013,2013,%,6.723371,E,
+GHA,2014-03-01,2014-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2014,2014,%,8.213882,E,
+GHA,2015-03-01,2015-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2015,2015,%,7.161254,E,
+GHA,2016-03-01,2016-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2016,2016,%,8.266501,E,
+GHA,2017-03-01,2017-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2017,2017,%,7.261725,E,
+GHA,2018-03-01,2018-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2018,2018,%,7.334274,E,
+GHA,2019-03-01,2019-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2019,2019,%,8.344284,E,
+GHA,2020-03-01,2020-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2020,2020,%,6.041285,E,
+GHA,2021-03-01,2021-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2021,2021,%,10.806023,E,
+GHA,2022-03-01,2022-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2022,2022,%,22.382094,E,
+GHA,2023-03-01,2023-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2023,2023,%,50.660015,E,
+GHA,2024-03-01,2024-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2024,2024,%,29.619069,E,
+GHA,2025-03-01,2025-03-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7003,March,2025,2025,%,26.500000,E,
+GHA,2001-04-01,2001-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2001,2001,%,67.758621,E,
+GHA,2002-04-01,2002-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2002,2002,%,3.083248,E,
+GHA,2003-04-01,2003-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2003,2003,%,23.030907,E,
+GHA,2004-04-01,2004-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2004,2004,%,19.611021,E,
+GHA,2005-04-01,2005-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2005,2005,%,14.837398,E,
+GHA,2006-04-01,2006-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2006,2006,%,10.501475,E,
+GHA,2007-04-01,2007-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2007,2007,%,9.129738,E,
+GHA,2008-04-01,2008-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2008,2008,%,13.160470,E,
+GHA,2009-04-01,2009-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2009,2009,%,19.325551,E,
+GHA,2010-04-01,2010-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2010,2010,%,5.833333,E,
+GHA,2011-04-01,2011-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2011,2011,%,4.176652,E,
+GHA,2012-04-01,2012-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2012,2012,%,3.539286,E,
+GHA,2013-04-01,2013-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2013,2013,%,6.574195,E,
+GHA,2014-04-01,2014-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2014,2014,%,6.964408,E,
+GHA,2015-04-01,2015-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2015,2015,%,7.175834,E,
+GHA,2016-04-01,2016-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2016,2016,%,8.372686,E,
+GHA,2017-04-01,2017-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2017,2017,%,6.626955,E,
+GHA,2018-04-01,2018-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2018,2018,%,7.402235,E,
+GHA,2019-04-01,2019-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2019,2019,%,7.282185,E,
+GHA,2020-04-01,2020-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2020,2020,%,12.829385,E,
+GHA,2021-04-01,2021-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2021,2021,%,6.405990,E,
+GHA,2022-04-01,2022-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2022,2022,%,26.661454,E,
+GHA,2023-04-01,2023-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2023,2023,%,48.553811,E,
+GHA,2024-04-01,2024-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2024,2024,%,26.800000,E,
+GHA,2025-04-01,2025-04-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7004,April,2025,2025,%,25.000000,E,
+GHA,2001-05-01,2001-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2001,2001,%,58.099688,E,
+GHA,2002-05-01,2002-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2002,2002,%,0.394089,E,
+GHA,2003-05-01,2003-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2003,2003,%,26.692836,E,
+GHA,2004-05-01,2004-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2004,2004,%,17.505809,E,
+GHA,2005-05-01,2005-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2005,2005,%,12.854318,E,
+GHA,2006-05-01,2006-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2006,2006,%,11.390187,E,
+GHA,2007-05-01,2007-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2007,2007,%,10.225485,E,
+GHA,2008-05-01,2008-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2008,2008,%,15.842055,E,
+GHA,2009-05-01,2009-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2009,2009,%,17.166324,E,
+GHA,2010-05-01,2010-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2010,2010,%,4.661760,E,
+GHA,2011-05-01,2011-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2011,2011,%,3.951775,E,
+GHA,2012-05-01,2012-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2012,2012,%,1.504526,E,
+GHA,2013-05-01,2013-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2013,2013,%,6.574195,E,
+GHA,2014-05-01,2014-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2014,2014,%,8.010175,E,
+GHA,2015-05-01,2015-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2015,2015,%,7.330976,E,
+GHA,2016-05-01,2016-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2016,2016,%,8.445040,E,
+GHA,2017-05-01,2017-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2017,2017,%,6.328182,E,
+GHA,2018-05-01,2018-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2018,2018,%,7.612457,E,
+GHA,2019-05-01,2019-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2019,2019,%,6.752412,E,
+GHA,2020-05-01,2020-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2020,2020,%,14.668859,E,
+GHA,2021-05-01,2021-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2021,2021,%,5.451587,E,
+GHA,2022-05-01,2022-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2022,2022,%,30.092593,E,
+GHA,2023-05-01,2023-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2023,2023,%,51.663597,E,
+GHA,2024-05-01,2024-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2024,2024,%,22.600000,E,
+GHA,2025-05-01,2025-05-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7005,May,2025,2025,%,22.800000,E,
+GHA,2001-06-01,2001-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2001,2001,%,48.833819,E,
+GHA,2002-06-01,2002-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2002,2002,%,0.587659,E,
+GHA,2003-06-01,2003-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2003,2003,%,30.574489,E,
+GHA,2004-06-01,2004-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2004,2004,%,16.032811,E,
+GHA,2005-06-01,2005-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2005,2005,%,11.760925,E,
+GHA,2006-06-01,2006-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2006,2006,%,10.695802,E,
+GHA,2007-06-01,2007-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2007,2007,%,9.870130,E,
+GHA,2008-06-01,2008-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2008,2008,%,17.777778,E,
+GHA,2009-06-01,2009-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2009,2009,%,15.535929,E,
+GHA,2010-06-01,2010-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2010,2010,%,6.115358,E,
+GHA,2011-06-01,2011-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2011,2011,%,2.783235,E,
+GHA,2012-06-01,2012-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2012,2012,%,1.125785,E,
+GHA,2013-06-01,2013-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2013,2013,%,7.330678,E,
+GHA,2014-06-01,2014-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2014,2014,%,7.931332,E,
+GHA,2015-06-01,2015-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2015,2015,%,7.398264,E,
+GHA,2016-06-01,2016-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2016,2016,%,8.541635,E,
+GHA,2017-06-01,2017-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2017,2017,%,6.159420,E,
+GHA,2018-06-01,2018-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2018,2018,%,7.303754,E,
+GHA,2019-06-01,2019-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2019,2019,%,6.488550,E,
+GHA,2020-06-01,2020-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2020,2020,%,13.802382,E,
+GHA,2021-06-01,2021-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2021,2021,%,7.235772,E,
+GHA,2022-06-01,2022-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2022,2022,%,30.705080,E,
+GHA,2023-06-01,2023-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2023,2023,%,54.119208,E,
+GHA,2024-06-01,2024-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2024,2024,%,24.000000,E,
+GHA,2025-06-01,2025-06-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7006,June,2025,2025,%,16.300000,E,
+GHA,2001-07-01,2001-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2001,2001,%,41.666667,E,
+GHA,2002-07-01,2002-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2002,2002,%,1.495513,E,
+GHA,2003-07-01,2003-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2003,2003,%,34.381139,E,
+GHA,2004-07-01,2004-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2004,2004,%,13.742690,E,
+GHA,2005-07-01,2005-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2005,2005,%,11.503856,E,
+GHA,2006-07-01,2006-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2006,2006,%,11.815562,E,
+GHA,2007-07-01,2007-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2007,2007,%,10.154639,E,
+GHA,2008-07-01,2008-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2008,2008,%,17.454375,E,
+GHA,2009-07-01,2009-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2009,2009,%,15.179283,E,
+GHA,2010-07-01,2010-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2010,2010,%,5.845728,E,
+GHA,2011-07-01,2011-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2011,2011,%,3.267974,E,
+GHA,2012-07-01,2012-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2012,2012,%,2.171338,E,
+GHA,2013-07-01,2013-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2013,2013,%,7.328311,E,
+GHA,2014-07-01,2014-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2014,2014,%,5.022684,E,
+GHA,2015-07-01,2015-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2015,2015,%,7.600839,E,
+GHA,2016-07-01,2016-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2016,2016,%,8.595887,E,
+GHA,2017-07-01,2017-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2017,2017,%,7.231556,E,
+GHA,2018-07-01,2018-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2018,2018,%,7.425068,E,
+GHA,2019-07-01,2019-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2019,2019,%,6.594800,E,
+GHA,2020-07-01,2020-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2020,2020,%,13.328488,E,
+GHA,2021-07-01,2021-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2021,2021,%,9.430894,E,
+GHA,2022-07-01,2022-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2022,2022,%,32.317979,E,
+GHA,2023-07-01,2023-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2023,2023,%,54.873521,E,
+GHA,2024-07-01,2024-07-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7007,July,2024,2024,%,21.500000,E,
+GHA,2001-08-01,2001-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2001,2001,%,29.822161,E,
+GHA,2002-08-01,2002-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2002,2002,%,6.111697,E,
+GHA,2003-08-01,2003-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2003,2003,%,33.664350,E,
+GHA,2004-08-01,2004-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2004,2004,%,16.939079,E,
+GHA,2005-08-01,2005-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2005,2005,%,10.228717,E,
+GHA,2006-08-01,2006-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2006,2006,%,10.778098,E,
+GHA,2007-08-01,2007-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2007,2007,%,10.041623,E,
+GHA,2008-08-01,2008-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2008,2008,%,17.541371,E,
+GHA,2009-08-01,2009-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2009,2009,%,14.762671,E,
+GHA,2010-08-01,2010-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2010,2010,%,5.327725,E,
+GHA,2011-08-01,2011-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2011,2011,%,3.793677,E,
+GHA,2012-08-01,2012-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2012,2012,%,1.524402,E,
+GHA,2013-08-01,2013-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2013,2013,%,7.931642,E,
+GHA,2014-08-01,2014-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2014,2014,%,5.181053,E,
+GHA,2015-08-01,2015-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2015,2015,%,7.617718,E,
+GHA,2016-08-01,2016-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2016,2016,%,8.477238,E,
+GHA,2017-08-01,2017-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2017,2017,%,7.327905,E,
+GHA,2018-08-01,2018-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2018,2018,%,8.000000,E,
+GHA,2019-08-01,2019-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2019,2019,%,8.200000,E,
+GHA,2020-08-01,2020-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2020,2020,%,11.243144,E,
+GHA,2021-08-01,2021-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2021,2021,%,10.846343,E,
+GHA,2022-08-01,2022-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2022,2022,%,34.366197,E,
+GHA,2023-08-01,2023-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2023,2023,%,51.900000,E,
+GHA,2024-08-01,2024-08-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7008,August,2024,2024,%,19.100000,E,
+GHA,2001-09-01,2001-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2001,2001,%,24.759285,E,
+GHA,2002-09-01,2002-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2002,2002,%,9.040794,E,
+GHA,2003-09-01,2003-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2003,2003,%,31.648129,E,
+GHA,2004-09-01,2004-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2004,2004,%,19.047619,E,
+GHA,2005-09-01,2005-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2005,2005,%,13.161290,E,
+GHA,2006-09-01,2006-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2006,2006,%,8.722919,E,
+GHA,2007-09-01,2007-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2007,2007,%,9.281594,E,
+GHA,2008-09-01,2008-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2008,2008,%,16.986564,E,
+GHA,2009-09-01,2009-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2009,2009,%,12.797375,E,
+GHA,2010-09-01,2010-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2010,2010,%,5.672727,E,
+GHA,2011-09-01,2011-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2011,2011,%,3.716449,E,
+GHA,2012-09-01,2012-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2012,2012,%,0.373769,E,
+GHA,2013-09-01,2013-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2013,2013,%,8.888065,E,
+GHA,2014-09-01,2014-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2014,2014,%,5.794998,E,
+GHA,2015-09-01,2015-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2015,2015,%,7.819678,E,
+GHA,2016-09-01,2016-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2016,2016,%,8.955121,E,
+GHA,2017-09-01,2017-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2017,2017,%,8.118361,E,
+GHA,2018-09-01,2018-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2018,2018,%,8.631579,E,
+GHA,2019-09-01,2019-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2019,2019,%,9.157980,E,
+GHA,2020-09-01,2020-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2020,2020,%,10.907424,E,
+GHA,2021-09-01,2021-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2021,2021,%,11.487603,E,
+GHA,2022-09-01,2022-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2022,2022,%,38.745751,E,
+GHA,2023-09-01,2023-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2023,2023,%,49.337870,E,
+GHA,2024-09-01,2024-09-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7009,September,2024,2024,%,22.100000,E,
+GHA,2001-10-01,2001-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2001,2001,%,26.016260,E,
+GHA,2002-10-01,2002-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2002,2002,%,5.913978,E,
+GHA,2003-10-01,2003-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2003,2003,%,35.634518,E,
+GHA,2004-10-01,2004-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2004,2004,%,15.119760,E,
+GHA,2005-10-01,2005-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2005,2005,%,14.369311,E,
+GHA,2006-10-01,2006-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2006,2006,%,7.617965,E,
+GHA,2007-10-01,2007-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2007,2007,%,8.821976,E,
+GHA,2008-10-01,2008-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2008,2008,%,15.000000,E,
+GHA,2009-10-01,2009-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2009,2009,%,13.550021,E,
+GHA,2010-10-01,2010-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2010,2010,%,5.613383,E,
+GHA,2011-10-01,2011-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2011,2011,%,4.047870,E,
+GHA,2012-10-01,2012-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2012,2012,%,3.619536,E,
+GHA,2013-10-01,2013-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2013,2013,%,6.887209,E,
+GHA,2014-10-01,2014-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2014,2014,%,6.518787,E,
+GHA,2015-10-01,2015-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2015,2015,%,7.814118,E,
+GHA,2016-10-01,2016-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2016,2016,%,8.640376,E,
+GHA,2017-10-01,2017-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2017,2017,%,8.212928,E,
+GHA,2018-10-01,2018-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2018,2018,%,8.924807,E,
+GHA,2019-10-01,2019-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2019,2019,%,7.518270,E,
+GHA,2020-10-01,2020-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2020,2020,%,12.639405,E,
+GHA,2021-10-01,2021-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2021,2021,%,10.973597,E,
+GHA,2022-10-01,2022-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2022,2022,%,43.641906,E,
+GHA,2023-10-01,2023-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2023,2023,%,44.744635,E,
+GHA,2024-10-01,2024-10-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7010,October,2024,2024,%,22.800000,E,
+GHA,2001-11-01,2001-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2001,2001,%,23.435419,E,
+GHA,2002-11-01,2002-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2002,2002,%,6.256742,E,
+GHA,2003-11-01,2003-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2003,2003,%,37.055838,E,
+GHA,2004-11-01,2004-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2004,2004,%,14.370370,E,
+GHA,2005-11-01,2005-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2005,2005,%,14.961140,E,
+GHA,2006-11-01,2006-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2006,2006,%,7.098592,E,
+GHA,2007-11-01,2007-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2007,2007,%,9.521305,E,
+GHA,2008-11-01,2008-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2008,2008,%,15.802113,E,
+GHA,2009-11-01,2009-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2009,2009,%,12.401493,E,
+GHA,2010-11-01,2010-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2010,2010,%,5.313653,E,
+GHA,2011-11-01,2011-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2011,2011,%,4.414856,E,
+GHA,2012-11-01,2012-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2012,2012,%,3.166612,E,
+GHA,2013-11-01,2013-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2013,2013,%,7.284472,E,
+GHA,2014-11-01,2014-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2014,2014,%,6.643010,E,
+GHA,2015-11-01,2015-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2015,2015,%,7.919862,E,
+GHA,2016-11-01,2016-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2016,2016,%,9.243184,E,
+GHA,2017-11-01,2017-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2017,2017,%,7.865169,E,
+GHA,2018-11-01,2018-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2018,2018,%,8.680556,E,
+GHA,2019-11-01,2019-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2019,2019,%,7.675340,E,
+GHA,2020-11-01,2020-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2020,2020,%,11.672794,E,
+GHA,2021-11-01,2021-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2021,2021,%,13.086420,E,
+GHA,2022-11-01,2022-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2022,2022,%,55.224941,E,
+GHA,2023-11-01,2023-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2023,2023,%,32.226714,E,
+GHA,2024-11-01,2024-11-30,81,'288,Ghana,23014,Food price inflation,6121,Value,7011,November,2024,2024,%,25.900000,E,
+GHA,2001-12-01,2001-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2001,2001,%,18.663304,E,
+GHA,2002-12-01,2002-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2002,2002,%,7.438895,E,
+GHA,2003-12-01,2003-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2003,2003,%,33.728981,E,
+GHA,2004-12-01,2004-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2004,2004,%,15.088757,E,
+GHA,2005-12-01,2005-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2005,2005,%,14.267352,E,
+GHA,2006-12-01,2006-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2006,2006,%,7.536558,E,
+GHA,2007-12-01,2007-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2007,2007,%,10.512552,E,
+GHA,2008-12-01,2008-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2008,2008,%,16.753431,E,
+GHA,2009-12-01,2009-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2009,2009,%,11.836238,E,
+GHA,2010-12-01,2010-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2010,2010,%,4.494382,E,
+GHA,2011-12-01,2011-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2011,2011,%,4.266389,E,
+GHA,2012-12-01,2012-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2012,2012,%,2.970101,E,
+GHA,2013-12-01,2013-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2013,2013,%,7.241271,E,
+GHA,2014-12-01,2014-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2014,2014,%,6.756997,E,
+GHA,2015-12-01,2015-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2015,2015,%,8.003760,E,
+GHA,2016-12-01,2016-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2016,2016,%,9.647119,E,
+GHA,2017-12-01,2017-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2017,2017,%,7.994078,E,
+GHA,2018-12-01,2018-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2018,2018,%,8.704592,E,
+GHA,2019-12-01,2019-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2019,2019,%,5.663690,E,
+GHA,2020-12-01,2020-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2020,2020,%,14.048059,E,
+GHA,2021-12-01,2021-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2021,2021,%,12.722853,E,
+GHA,2022-12-01,2022-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2022,2022,%,59.601158,E,
+GHA,2023-12-01,2023-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2023,2023,%,28.682449,E,
+GHA,2024-12-01,2024-12-31,81,'288,Ghana,23014,Food price inflation,6121,Value,7012,December,2024,2024,%,27.800000,E,

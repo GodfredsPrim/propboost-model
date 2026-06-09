@@ -1,0 +1,40 @@
+# =============================================================================
+#  Ghana Agricultural Commodity Price Forecaster — Python Dependencies
+# =============================================================================
+#
+#  INSTALLATION INSTRUCTIONS (for non-coders):
+#  -------------------------------------------
+#  Open your terminal / command prompt and run:
+#
+#      python -m pip install -r requirements.txt
+#
+#  This will automatically download and install all the packages below.
+#  You only need to do this once.
+#
+#  If you get permission errors on Linux/Mac, try:
+#      python -m pip install --user -r requirements.txt
+#
+#  REQUIREMENTS:
+#  -------------
+#  - Python 3.9 or higher
+#  - Windows, Mac, or Linux
+#  - About 2 GB of free disk space (for models and data)
+#
+# =============================================================================
+
+# --- Core data & math libraries ---
+numpy>=1.24.0            # Mathematical operations (arrays, statistics)
+pandas>=2.0.0            # Spreadsheet-like data handling (CSV, tables)
+scikit-learn>=1.3.0      # Model evaluation metrics (MAE, RMSE, R²)
+
+# --- Time-series forecasting model ---
+prophet>=1.1.0           # Facebook's Prophet — captures trends & seasons
+
+# --- Machine learning for corrections ---
+xgboost>=2.0.0           # XGBoost — learns price corrections from weather/fuel/etc.
+
+# --- Plotting & visualization ---
+matplotlib>=3.7.0        # Creates charts and plots
+
+# --- Model saving/loading ---
+joblib>=1.3.0            # Saves trained models to disk (.pkl files)
